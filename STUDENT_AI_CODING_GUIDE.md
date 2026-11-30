@@ -1,5 +1,5 @@
 # 🤖 Mission Briefing: Building Our Sorting Machine Brain with AI!
-**A 4th-Grade Team Guide to Coding a Raspberry Pi Zero with Antigravity or Claude Code**
+**A 4th-Grade Team Guide to Coding a Raspberry Pi Zero with Claude Code**
 
 Welcome, Engineers! 🚀
 
@@ -7,7 +7,7 @@ You are building an awesome **Sorting Machine** for **Destination Imagination**.
 
 To make your machine smart enough to recognize shapes and sort them into the right bins, it needs **software** (computer code written in a language called **Python**).
 
-The coolest part? You don't have to memorize a giant book of computer code! You are going to use an **AI Software Engineering Harness** (like **Antigravity** or **Claude Code**).
+The coolest part? You don't have to memorize a giant book of computer code! You are going to use an **AI Software Engineering Harness** (like **Claude Code**).
 
 ---
 
@@ -20,7 +20,7 @@ Imagine you are the **Chief Architect** building a giant LEGO castle, and you ha
 ```mermaid
 flowchart LR
     Team["👧👦 Your DI Team\n(The Designers & Bosses)"]
-    AI["🤖 AI Coding Harness\n(Antigravity / Claude Code)"]
+    AI["🤖 AI Coding Harness\n(Claude Code)"]
     Code["🐍 Python Code Files\n(Camera + Sensors + Motors)"]
     Pi["🍓 Raspberry Pi Zero\n(Your Sorting Machine!)"]
 
@@ -98,7 +98,7 @@ Here is the secret recipe real software engineers use. Follow these 5 steps in o
 **Why we do this:** An AI coding tool works inside a **folder** on your computer. Keeping all your plans and Python files in one clean folder stops things from getting lost.
 
 1. Make a new folder on your computer named `sorting_machine`.
-2. Open **Antigravity** or **Claude Code** and open that `sorting_machine` folder.
+2. Open **Claude Code** and open that `sorting_machine` folder.
 
 ---
 
@@ -275,10 +275,6 @@ Here is how to report a problem to your AI:
 
 ---
 
-## 🏆 Team Checklist Before Competition Day
+## 🏆 Good Luck! 
 
-- [ ] **Folder Check:** All our code and `.md` plans are saved inside our project folder.
-- [ ] **Lighting Check:** Our camera looks inside a shaded tunnel with a plain dark background so gym lights don't confuse it.
-- [ ] **Battery Check:** Our motor/servo battery pack has fresh batteries and shares a `GND` wire with the Raspberry Pi Zero.
-- [ ] **Hardware Test:** We ran `test_hardware.py` and every servo gate moves smoothly to the right bin.
-- [ ] **Team Understanding:** Every teammate can explain to the Destination Imagination Appraisers **what the Inputs are**, **how the Pi Zero detects the shapes**, and **how the Outputs sort them**!
+Remember if you get stuck you can ask your AI for help and it will answer lots of your questions and if you get really stuck, ask an adult. 

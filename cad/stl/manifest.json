@@ -1,0 +1,122 @@
+{
+  "units": "mm",
+  "parts": [
+    {
+      "file": "flatbed_with_rack.stl",
+      "print_qty": 1,
+      "triangles": 776,
+      "file_bytes": 38884,
+      "bbox_mm": [
+        150.0,
+        108.5,
+        11.0
+      ],
+      "volume_cm3": 91.55,
+      "watertight": true
+    },
+    {
+      "file": "collector_box.stl",
+      "print_qty": 3,
+      "triangles": 44,
+      "file_bytes": 2284,
+      "bbox_mm": [
+        45.2,
+        93.2,
+        50.0
+      ],
+      "volume_cm3": 34.23,
+      "watertight": true
+    },
+    {
+      "file": "axle_mount.stl",
+      "print_qty": 2,
+      "triangles": 1196,
+      "file_bytes": 59884,
+      "bbox_mm": [
+        14.0,
+        90.0,
+        18.5
+      ],
+      "volume_cm3": 7.89,
+      "watertight": true
+    },
+    {
+      "file": "axle_rod.stl",
+      "print_qty": 2,
+      "triangles": 160,
+      "file_bytes": 8084,
+      "bbox_mm": [
+        5.0,
+        90.0,
+        4.6
+      ],
+      "volume_cm3": 1.7,
+      "watertight": true
+    },
+    {
+      "file": "wheel.stl",
+      "print_qty": 4,
+      "triangles": 928,
+      "file_bytes": 46484,
+      "bbox_mm": [
+        19.0,
+        19.0,
+        8.0
+      ],
+      "volume_cm3": 1.43,
+      "watertight": true
+    },
+    {
+      "file": "pinion_gear.stl",
+      "print_qty": 1,
+      "triangles": 1716,
+      "file_bytes": 85884,
+      "bbox_mm": [
+        35.5,
+        35.5,
+        8.0
+      ],
+      "volume_cm3": 4.82,
+      "watertight": true
+    },
+    {
+      "file": "rail_section_left.stl",
+      "print_qty": 1,
+      "triangles": 180,
+      "file_bytes": 9084,
+      "bbox_mm": [
+        158.0,
+        100.0,
+        14.0
+      ],
+      "volume_cm3": 54.41,
+      "watertight": true
+    },
+    {
+      "file": "rail_section_right.stl",
+      "print_qty": 1,
+      "triangles": 180,
+      "file_bytes": 9084,
+      "bbox_mm": [
+        150.0,
+        100.0,
+        14.0
+      ],
+      "volume_cm3": 53.4,
+      "watertight": true
+    },
+    {
+      "file": "motor_mount_28byj48.stl",
+      "print_qty": 1,
+      "triangles": 904,
+      "file_bytes": 45284,
+      "bbox_mm": [
+        48.0,
+        58.0,
+        23.0
+      ],
+      "volume_cm3": 29.73,
+      "watertight": true
+    }
+  ]
+}
