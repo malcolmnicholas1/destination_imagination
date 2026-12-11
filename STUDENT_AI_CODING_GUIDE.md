@@ -275,10 +275,6 @@ Here is how to report a problem to your AI:
 
 ---
 
-## 🏆 Team Checklist Before Competition Day
+## 🏆 Good Luck!
 
-- [ ] **Folder Check:** All our code and `.md` plans are saved inside our project folder.
-- [ ] **Lighting Check:** Our camera looks inside a shaded tunnel with a plain dark background so gym lights don't confuse it.
-- [ ] **Battery Check:** Our motor/servo battery pack has fresh batteries and shares a `GND` wire with the Raspberry Pi Zero.
-- [ ] **Hardware Test:** We ran `test_hardware.py` and every servo gate moves smoothly to the right bin.
-- [ ] **Team Understanding:** Every teammate can explain to the Destination Imagination Appraisers **what the Inputs are**, **how the Pi Zero detects the shapes**, and **how the Outputs sort them**!
+Remember, ask lots of questions to the AI helping you and also the people helping you
